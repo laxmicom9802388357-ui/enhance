@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EnhanceAI — Free AI Photo Enhancer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    }
+    .upload-area {
+      transition: all 0.3s ease;
+    }
+    .upload-area:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.3);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-md fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-wand-magic-sparkles text-violet-500 text-3xl"></i>
+        <span class="text-2xl font-bold tracking-tight">EnhanceAI</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#" class="hover:text-violet-400 transition">How it Works</a>
+        <a href="#" class="hover:text-violet-400 transition">Examples</a>
+        <a href="#" class="hover:text-violet-400 transition">Pricing</a>
+        <a href="#" class="hover:text-violet-400 transition">Blog</a>
+      </div>
+      <a href="#" class="bg-white text-black px-6 py-2.5 rounded-full font-semibold hover:bg-violet-100 transition">
+        Try for Free
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg pt-32 pb-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+        Free AI Photo Enhancer<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-violet-200">
+          Studio Quality in One Click
+        </span>
+      </h1>
+      <p class="text-xl text-zinc-200 max-w-2xl mx-auto mb-10">
+        Instantly improve skin tone, lighting, sharpness, and resolution. 
+        Turn ordinary photos into professional studio-quality images using AI.
+      </p>
+
+      <!-- Upload Area -->
+      <div class="max-w-xl mx-auto">
+        <div onclick="fakeUpload()" class="upload-area bg-white/10 backdrop-blur-xl border-2 border-dashed border-violet-400 rounded-3xl p-12 cursor-pointer">
+          <i class="fa-solid fa-cloud-arrow-up text-6xl text-violet-300 mb-6"></i>
+          <p class="text-2xl font-medium mb-2">Drop your photo here</p>
+          <p class="text-zinc-400 mb-6">or</p>
+          <button class="bg-violet-600 hover:bg-violet-700 px-10 py-4 rounded-2xl font-semibold text-lg transition flex items-center gap-3 mx-auto">
+            <i class="fa-solid fa-upload"></i>
+            Choose Image
+          </button>
+          <p class="text-xs text-zinc-500 mt-8">Supports JPG, PNG • Max 20MB • No signup required</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 mt-10 text-sm text-zinc-400">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-bolt text-emerald-400"></i>
+          <span>Lightning Fast</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-shield-halved text-emerald-400"></i>
+          <span>Private & Secure</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-star text-emerald-400"></i>
+          <span>Studio-Quality Results</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-20 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Powerful AI Enhancements</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700 hover:border-violet-500 transition">
+          <i class="fa-solid fa-face-smile text-4xl text-pink-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Perfect Skin Tone</h3>
+          <p class="text-zinc-400">Even out skin, remove blemishes, and achieve flawless, natural studio lighting.</p>
+        </div>
+        <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700 hover:border-violet-500 transition">
+          <i class="fa-solid fa-sun text-4xl text-amber-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Professional Lighting</h3>
+          <p class="text-zinc-400">Transform flat or harsh lighting into soft, beautiful studio-quality illumination.</p>
+        </div>
+        <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700 hover:border-violet-500 transition">
+          <i class="fa-solid fa-up-right-and-down-left-from-center text-4xl text-cyan-400 mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-3">Upscale Resolution</h3>
+          <p class="text-zinc-400">Increase clarity and resolution up to 4K without losing quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Enhance in Seconds</h2>
+      <p class="text-zinc-400 mb-12">Three simple steps to studio-quality photos</p>
+      
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <div class="w-16 h-16 mx-auto bg-violet-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-6">1</div>
+          <h3 class="text-xl font-semibold mb-2">Upload Photo</h3>
+          <p class="text-zinc-400">Drag & drop or select any image</p>
+        </div>
+        <div>
+          <div class="w-16 h-16 mx-auto bg-violet-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-6">2</div>
+          <h3 class="text-xl font-semibold mb-2">AI Magic</h3>
+          <p class="text-zinc-400">Our AI fixes lighting, skin, sharpness automatically</p>
+        </div>
+        <div>
+          <div class="w-16 h-16 mx-auto bg-violet-600 rounded-2xl flex items-center justify-center text-3xl font-bold mb-6">3</div>
+          <h3 class="text-xl font-semibold mb-2">Download</h3>
+          <p class="text-zinc-400">Get your enhanced photo instantly — free!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Footer -->
+  <footer class="bg-black py-16 border-t border-zinc-800">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-6">Ready to get studio-quality photos?</h2>
+      <button onclick="fakeUpload()" 
+              class="bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-700 hover:to-fuchsia-700 text-white text-xl font-semibold px-12 py-6 rounded-3xl transition">
+        Upload Your Photo Now — It's Free
+      </button>
+      <p class="text-zinc-500 mt-8 text-sm">No credit card • No watermark on free enhancements • Works on mobile too</p>
+    </div>
+  </footer>
+
+  <script>
+    function fakeUpload() {
+      alert("🎉 In a real website this would open the file uploader.\n\nFor now, imagine uploading your photo and seeing beautiful studio-quality results with perfect skin tone and lighting!");
+    }
+
+    // Tailwind script already included via CDN
+  </script>
+</body>
+</html>
